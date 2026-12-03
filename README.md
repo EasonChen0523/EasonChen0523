@@ -1,16 +1,19 @@
-## Hi there 👋
+# Eason Chen
 
-<!--
-**EasonChen0523/EasonChen0523** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer working in C++, image processing, computer graphics, computer vision, and CAD, with a focus on dental CAD and orthodontic simulation. I work in Traditional Chinese and English.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Image processing and computer vision
+- Computer graphics and CAD software
+- Dental CAD, including CT segmentation and surgical-guide geometry
+
+## Featured projects
+
+- **[DentalCT-LSM-Segmentation](https://github.com/EasonChen0523/DentalCT-LSM-Segmentation)** — Master's thesis code for dental CT level-set tooth-root segmentation: the 2011 sources plus a C++17 library and `lsm-segment` CLI, with golden tests against the original routines.
+- **[OpenFrameSurgicalGuide](https://github.com/EasonChen0523/OpenFrameSurgicalGuide)** — A Python voxel signed-distance pipeline that builds an open-frame dental surgical guide from a segmented arch, rails, struts, and stepped implant sleeves.
+- **[Echo-SGNN](https://github.com/EasonChen0523/Echo-SGNN)** — A public experimental system for invoking persona-based responses across six semantic tone layers.
+
+## Tech
+
+C++17 · CMake · Python · NumPy · SciPy · PyVista · VTK · scikit-image
